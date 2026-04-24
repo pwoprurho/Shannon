@@ -24,8 +24,8 @@ prost = "0.13"
 prost-types = "0.13"
 
 # WASM runtime (optional, gated behind wasi feature)
-wasmtime = { version = "28.0", optional = true }
-wasmtime-wasi = { version = "28.0", optional = true }
+wasmtime = { version = "35.0", optional = true }
+wasmtime-wasi = { version = "33.0", optional = true }
 
 # Serialization
 serde = { version = "1.0", features = ["derive"] }
@@ -65,7 +65,7 @@ redis = { version = "0.24", features = ["aio", "tokio-comp", "connection-manager
 
 
 # Memory management
-bytes = "1.8"
+bytes = "1.11"
 
 # Policy engine (OPA)
 opa-wasm = "0.1"
